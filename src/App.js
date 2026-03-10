@@ -25,13 +25,13 @@ function App() {
 export default App; */
 
 import React from "react";
-import CounterFunction from "./components/CounterFunction";
+import ClickHandler from "./components/ClickHandler";
 
 function App() {
   return (
     <div>
       <h1>React Counter Example</h1>
-      <CounterFunction />
+      <ClickHandler />
     </div>
   );
 }
